@@ -895,7 +895,14 @@ a {
   object-fit:cover;
   border-radius:50%;
   box-shadow:0 24px 55px #12364a30;
-  transform:rotate(2deg);
+  animation:water-art-float 3.2s ease-in-out infinite;
+}
+@keyframes water-art-float {
+  0%,100% { transform:translateY(0) rotate(2deg); }
+  50% { transform:translateY(-14px) rotate(-1deg); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .water-art { animation:none; }
 }
 @media(max-width:600px) {
   .water-art {
