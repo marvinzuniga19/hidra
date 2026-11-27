@@ -27,6 +27,6 @@ nav.querySelectorAll("a").forEach(link => {
 // Si el APK todavía no está colocado, explica cómo configurarlo.
 downloadButton.addEventListener("click", event => {
   if (APK_PATH === "app/hidra.apk") {
-    downloadHint.textContent = "Coloca tu APK en la carpeta app/ y nómbralo hidra.apk.";
+    downloadHint.textContent = "Da click o pica el apk para su instalacion.";
   }
 });
